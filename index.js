@@ -10,8 +10,8 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.send("Application under development !");
 });
-app.get("/helth", (req, res) => {
-  res.send("Application Helth is Good !");
+app.get("/health", (req, res) => {
+  res.send("Application Health is Good !");
 });
 
 app.listen(port, () => {
