@@ -8,7 +8,7 @@ app.use(express.json());
 
 
 app.get("/", (req, res) => {
-  res.send("Application under development !");
+  res.send("Application under development || CI/CD implemented successfully !");
 });
 app.get("/health", (req, res) => {
   res.send("Application Health is Good !");
